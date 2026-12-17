@@ -43,7 +43,7 @@ Ready to install (the latest release, <https://github.com/acrylblends/48-workflo
 Not signed yet: on macOS right-click the app and choose Open; on Windows, if SmartScreen asks, click More info and then
 Run anyway. A smaller build on Electrobun (system webview, Bun): <https://github.com/acrylblends/48-workflow-automation-eb>.
 
-Or make your own copy to change: `npx acryl new my-automation github:acrylblends/48-workflow-automation`.
+Or make your own copy to change: `npx acryl new my-automation github:acrylblends/48-workflow-automation`. With Homebrew on macOS or Linux, `brew install acryl` installs the command (`brew upgrade acryl` updates it; [formula](https://formulae.brew.sh/formula/acryl)), then `acryl new my-automation github:acrylblends/48-workflow-automation` does the same.
 
 ## Develop
 
